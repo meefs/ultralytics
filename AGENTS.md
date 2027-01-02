@@ -73,7 +73,7 @@ Work on a feature branch in a new git worktree (`git fetch origin main && git wo
 
 ```bash
 # Same install as the CI Tests job; [dev] does not include ruff
-uv pip install -e ".[dev,export-base,export-openvino]" ruff
+uv pip install -e ".[dev,export-base,export-openvino]" ruff "git+https://github.com/ultralytics/CLIP.git"
 
 # From an empty directory, with <repo> as the path of your worktree
 YOLO_AUTOINSTALL=false pytest -n auto --dist=loadfile <repo>/tests --export-env base
